@@ -24,7 +24,7 @@ public class Fibonacci {
                 continue;
             }
             
-             
+
             int[] fibonacci = new int[n];
             fibonacci[0] = 1;
             if (n > 1) {
@@ -45,7 +45,7 @@ public class Fibonacci {
         // Imprimir todos los calculos del fibonacci
         System.out.println("=== Términos que calculaste durante esta sesión ===");
         for (int i = 0; i < RespuestasCalculadas.size(); i++) {
-            System.out.println("Cálculo " + (i + 1) + ": " + RespuestasCalculadas.get(i));
+            System.out.println("Fibonacci " + (i + 1) + ": " + RespuestasCalculadas.get(i));
         }
         System.out.println("\nbai bai");
         
